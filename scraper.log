@@ -1466,3 +1466,5 @@
 2026-12-01 14:23:38,157 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='hot.detik.com', port=443): Read timed out. (read timeout=20)")': /celebs
 2026-12-01 14:23:40,656 [INFO] Berhasil memperbarui 2281 berita infotainment.
 2026-12-01 14:23:45,363 [INFO] Berhasil membersihkan dan memperbarui 19965 berita.
+2026-12-02 20:10:46,872 [INFO] Berhasil memperbarui 2368 berita infotainment.
+2026-12-02 20:10:51,703 [INFO] Berhasil membersihkan dan memperbarui 20207 berita.
