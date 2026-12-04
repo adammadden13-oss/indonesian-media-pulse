@@ -1476,3 +1476,10 @@
 2026-12-03 23:53:27,320 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='hot.detik.com', port=443): Read timed out. (read timeout=20)")': /celebs
 2026-12-03 23:53:29,769 [INFO] Berhasil memperbarui 2442 berita infotainment.
 2026-12-03 23:53:36,395 [INFO] Berhasil membersihkan dan memperbarui 20443 berita.
+2026-12-04 13:00:29,486 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='hot.detik.com', port=443): Read timed out. (read timeout=20)")': /celebs
+2026-12-04 13:00:32,152 [INFO] Berhasil memperbarui 2532 berita infotainment.
+2026-12-04 13:00:53,311 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.detik.com', port=443): Read timed out. (read timeout=20)")': /
+2026-12-04 13:01:15,535 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.detik.com', port=443): Read timed out. (read timeout=20)")': /
+2026-12-04 13:01:39,757 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.detik.com', port=443): Read timed out. (read timeout=20)")': /
+2026-12-04 13:01:59,980 [ERROR] Gagal mengambil DetikCom: HTTPSConnectionPool(host='www.detik.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.detik.com', port=443): Read timed out. (read timeout=20)"))
+2026-12-04 13:02:03,480 [INFO] Berhasil membersihkan dan memperbarui 20614 berita.
