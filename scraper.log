@@ -1499,3 +1499,5 @@
 2026-12-06 05:56:20,507 [ERROR] Error pada DetikHot Celebs: HTTPSConnectionPool(host='hot.detik.com', port=443): Max retries exceeded with url: /celebs (Caused by ReadTimeoutError("HTTPSConnectionPool(host='hot.detik.com', port=443): Read timed out. (read timeout=20)"))
 2026-12-06 05:56:21,014 [INFO] Berhasil memperbarui 2630 berita infotainment.
 2026-12-06 05:56:25,937 [INFO] Berhasil membersihkan dan memperbarui 21045 berita.
+2026-12-07 06:20:35,501 [INFO] Berhasil memperbarui 2714 berita infotainment.
+2026-12-07 06:20:39,221 [INFO] Berhasil membersihkan dan memperbarui 21281 berita.
