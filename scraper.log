@@ -1521,3 +1521,7 @@
 2026-12-11 13:46:39,780 [INFO] Berhasil membersihkan dan memperbarui 22084 berita.
 2026-12-12 13:44:31,002 [INFO] Berhasil memperbarui 3168 berita infotainment.
 2026-12-12 13:44:34,263 [INFO] Berhasil membersihkan dan memperbarui 22307 berita.
+2026-12-13 11:46:17,923 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='hot.detik.com', port=443): Read timed out. (read timeout=20)")': /celebs
+2026-12-13 11:46:19,965 [INFO] Berhasil memperbarui 3233 berita infotainment.
+2026-12-13 11:46:41,311 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.detik.com', port=443): Read timed out. (read timeout=20)")': /
+2026-12-13 11:46:45,291 [INFO] Berhasil membersihkan dan memperbarui 22537 berita.
