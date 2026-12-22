@@ -1590,3 +1590,9 @@
 2026-12-21 04:03:01,868 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.detik.com', port=443): Read timed out. (read timeout=20)")': /
 2026-12-21 04:03:22,089 [ERROR] Gagal mengambil DetikCom: HTTPSConnectionPool(host='www.detik.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.detik.com', port=443): Read timed out. (read timeout=20)"))
 2026-12-21 04:03:23,986 [INFO] Berhasil membersihkan dan memperbarui 24121 berita.
+2026-12-22 05:38:50,466 [INFO] Berhasil memperbarui 3894 berita infotainment.
+2026-12-22 05:38:53,218 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)'))': /
+2026-12-22 05:38:55,238 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)'))': /
+2026-12-22 05:38:59,261 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)'))': /
+2026-12-22 05:38:59,283 [ERROR] Gagal mengambil iNews: HTTPSConnectionPool(host='www.inews.id', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))
+2026-12-22 05:39:00,180 [INFO] Berhasil membersihkan dan memperbarui 24375 berita.
